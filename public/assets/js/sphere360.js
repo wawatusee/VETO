@@ -52,6 +52,8 @@ export function createSphere360View(container, src, orientation = { yaw: 0, pitc
   }
 
   function onPointerDown(event) {
+    event.preventDefault();
+    renderer.domElement.focus({ preventScroll: true });
     dragging = true;
     startX = event.clientX;
     startY = event.clientY;

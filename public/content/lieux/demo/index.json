@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "type": "place",
+  "id": "lieu-demo",
+  "title": "Lieu de démonstration",
+  "views": [
+    { "id": "vue-entree", "path": "views/entree.json" },
+    { "id": "vue-cour", "path": "views/cour.json" },
+    { "id": "vue-salon-360", "path": "views/salon-360.json" }
+  ],
+  "media": [
+    { "id": "media-entree-panorama", "path": "../media/entree-panorama.json" },
+    { "id": "media-cour", "path": "../media/cour.json" },
+    { "id": "media-salon-360", "path": "../media/salon-360.json" }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "view",
+  "id": "vue-entree",
+  "title": "Entrée panoramique",
+  "presentation": {
+    "mode": "panorama",
+    "media": "media-entree-panorama",
+    "arrival": { "x": 0.5 }
+  },
+  "hotspots": []
+}

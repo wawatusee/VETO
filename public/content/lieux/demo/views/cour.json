@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "type": "view",
+  "id": "vue-cour",
+  "title": "Cour en image simple",
+  "presentation": {
+    "mode": "image",
+    "media": "media-cour"
+  },
+  "hotspots": []
+}

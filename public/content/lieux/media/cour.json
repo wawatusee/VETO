@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "type": "media",
+  "id": "media-cour",
+  "mediaType": "image",
+  "title": "Cour",
+  "source": "images/cour.png",
+  "alt": "Image simple de démonstration de la cour"
+}

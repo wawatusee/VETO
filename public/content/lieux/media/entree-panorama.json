@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "type": "media",
+  "id": "media-entree-panorama",
+  "mediaType": "image",
+  "title": "Panorama de l'entrée",
+  "source": "images/entree-panorama.png",
+  "alt": "Panorama horizontal de démonstration"
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "view",
+  "id": "vue-salon-360",
+  "title": "Salon en 360°",
+  "presentation": {
+    "mode": "panorama360",
+    "media": "media-salon-360",
+    "orientation": { "yaw": 0, "pitch": 0 }
+  },
+  "hotspots": []
+}

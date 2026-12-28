@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "type": "media",
+  "id": "media-salon-360",
+  "mediaType": "image",
+  "title": "Salon 360",
+  "source": "images/salon-360.png",
+  "alt": "Image équirectangulaire de démonstration du salon"
+}

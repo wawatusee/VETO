@@ -38,6 +38,7 @@ export function createPanoramaView(container, src, alt, arrivalX = 0.5) {
   viewport.setAttribute('aria-label', `${alt || 'Panorama'}. Utilisez les flèches gauche et droite ou glissez pour vous déplacer.`);
   const img = document.createElement('img');
   img.alt = alt;
+  img.draggable = false;
   viewport.append(img);
   container.append(viewport);
   let disposed = false;
@@ -103,6 +104,8 @@ export function createPanoramaView(container, src, alt, arrivalX = 0.5) {
   }
 
   function onPointerDown(event) {
+    event.preventDefault();
+    viewport.focus({ preventScroll: true });
     if (minOffset === maxOffset) return;
     dragging = true;
     startX = event.clientX;
